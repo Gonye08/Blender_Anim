@@ -1,0 +1,21 @@
+# Blender backups
+*.blend1
+*.blend2
+*.blend@
+*.blend~
+
+# Blender cache
+*.cache/
+cache/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
